@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the official system description report when referencing this research."
+title: "LIMEN-LRAC research portfolio"
+type: software
+authors:
+  - family-names: "Orozco Cortés"
+    given-names: "Juan Felipe"
+date-released: 2026-12-27
+url: "https://github.com/topassky3/limen-lrac-research"
+preferred-citation:
+  type: report
+  title: "LIMEN-LRAC: Output-Projection Adaptation and Reproducible Incremental Inference for Low-Resource Speech Coding"
+  authors:
+    - family-names: "Orozco Cortés"
+      given-names: "Juan Felipe"
+  collection-title: "LRAC 2.0 Challenge – System Description Reports"
+  year: 2026
+  month: 12
+  start: 138
+  end: 143
+  institution:
+    name: "LRAC Challenge Organizing Committee"
+  url: "https://crowdsourcing.cisco.com/lrac-challenge/2026/assets/files/proceedings/track2/lrac2_track2_10_juan1orozco_system_report.pdf"
